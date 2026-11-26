@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 562" font-family="Lato, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-flow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b82c4"/>
+    </marker>
+    <marker id="arrow-input" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b5bdc6"/>
+    </marker>
+    <marker id="arrow-score" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f09228"/>
+    </marker>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef7fd"/>
+      <stop offset="1" stop-color="#c9e2f3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="562" fill="#ffffff"/>
+
+  <!-- Main loop: LLM -> tilt -> attempt -> feedback -> LLM -->
+  <g fill="none" stroke="#3b82c4" stroke-width="4.5" stroke-dasharray="11 8" stroke-linecap="round" marker-end="url(#arrow-flow)">
+    <path d="M168,152 Q240,85 318,100"/>
+    <path d="M474,100 Q650,105 685,212"/>
+    <path d="M682,376 Q660,487 484,487"/>
+    <path d="M318,487 Q140,487 112,358"/>
+  </g>
+
+  <!-- Score inputs: attempt + feedback -> score -->
+  <g fill="none" stroke="#b5bdc6" stroke-width="3.5" stroke-dasharray="2 7" stroke-linecap="round" marker-end="url(#arrow-input)">
+    <path d="M640,297 Q545,315 470,322"/>
+    <path d="M400,452 V378"/>
+  </g>
+
+  <!-- Score -> tilt -->
+  <path d="M400,276 V222" fill="none" stroke="#f09228" stroke-width="3.5" stroke-dasharray="2 7" stroke-linecap="round" marker-end="url(#arrow-score)"/>
+
+  <!-- LLM -->
+  <circle cx="115" cy="275" r="72" fill="#fdf6ec" stroke="#333" stroke-width="3"/>
+  <g stroke="#555" stroke-width="1.8">
+    <line x1="80" y1="240" x2="115" y2="228"/>
+    <line x1="80" y1="240" x2="115" y2="252"/>
+    <line x1="80" y1="240" x2="115" y2="276"/>
+    <line x1="80" y1="240" x2="115" y2="300"/>
+    <line x1="80" y1="265" x2="115" y2="228"/>
+    <line x1="80" y1="265" x2="115" y2="252"/>
+    <line x1="80" y1="265" x2="115" y2="276"/>
+    <line x1="80" y1="265" x2="115" y2="300"/>
+    <line x1="80" y1="290" x2="115" y2="228"/>
+    <line x1="80" y1="290" x2="115" y2="252"/>
+    <line x1="80" y1="290" x2="115" y2="276"/>
+    <line x1="80" y1="290" x2="115" y2="300"/>
+    <line x1="115" y1="228" x2="150" y2="252"/>
+    <line x1="115" y1="228" x2="150" y2="276"/>
+    <line x1="115" y1="252" x2="150" y2="252"/>
+    <line x1="115" y1="252" x2="150" y2="276"/>
+    <line x1="115" y1="276" x2="150" y2="252"/>
+    <line x1="115" y1="276" x2="150" y2="276"/>
+    <line x1="115" y1="300" x2="150" y2="252"/>
+    <line x1="115" y1="300" x2="150" y2="276"/>
+  </g>
+  <g stroke="#333" stroke-width="2.5">
+    <circle cx="80" cy="240" r="8" fill="#3b82c4"/>
+    <circle cx="80" cy="265" r="8" fill="#3b82c4"/>
+    <circle cx="80" cy="290" r="8" fill="#3b82c4"/>
+    <circle cx="115" cy="228" r="8" fill="#8b5cc4"/>
+    <circle cx="115" cy="252" r="8" fill="#8b5cc4"/>
+    <circle cx="115" cy="276" r="8" fill="#8b5cc4"/>
+    <circle cx="115" cy="300" r="8" fill="#8b5cc4"/>
+    <circle cx="150" cy="252" r="8" fill="#3a9d5d"/>
+    <circle cx="150" cy="276" r="8" fill="#3a9d5d"/>
+  </g>
+  <text x="115" y="334" text-anchor="middle" font-size="24" font-weight="700" fill="#222">LLM</text>
+
+  <!-- Next-token distribution from the LLM, before the tilt -->
+  <g fill="#9aa5b1">
+    <rect x="80" y="133" width="11" height="50" rx="2"/>
+    <rect x="95" y="149" width="11" height="34" rx="2"/>
+    <rect x="110" y="167" width="11" height="16" rx="2"/>
+    <rect x="125" y="175" width="11" height="8" rx="2"/>
+    <rect x="140" y="179" width="11" height="4" rx="2"/>
+  </g>
+  <line x1="75" y1="183" x2="156" y2="183" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Hand mirror -->
+  <path d="M380,170 Q400,184 420,170 L407,190 V202 H393 V190 Z" fill="#b7793c" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="385" y="200" width="30" height="13" rx="6.5" fill="#d9a05b" stroke="#333" stroke-width="3"/>
+  <ellipse cx="400" cy="100" rx="66" ry="76" fill="#d9a05b" stroke="#333" stroke-width="3"/>
+  <ellipse cx="400" cy="100" rx="59" ry="69" fill="none" stroke="#b7793c" stroke-width="2" stroke-dasharray="3 5"/>
+  <ellipse cx="400" cy="100" rx="52" ry="62" fill="url(#glass)" stroke="#333" stroke-width="2"/>
+  <path d="M366,62 Q374,48 390,43" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M370,74 Q373,68 379,66" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+  <g fill="#f5c542" stroke="#333" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M482,32 L486.5,43.5 L498,48 L486.5,52.5 L482,64 L477.5,52.5 L466,48 L477.5,43.5 Z"/>
+    <path d="M322,140 L325,147 L332,150 L325,153 L322,160 L319,153 L312,150 L319,147 Z"/>
+  </g>
+  <text x="374" y="211" text-anchor="end" font-size="22" font-weight="700" fill="#222" letter-spacing="1">TILT</text>
+
+  <!-- Reflected (tilted) distribution -->
+  <g>
+    <rect x="362" y="96" width="12" height="28" rx="2" fill="#9aa5b1"/>
+    <rect x="378" y="74" width="12" height="50" rx="2" fill="#3a9d5d"/>
+    <rect x="394" y="99" width="12" height="25" rx="2" fill="#3a9d5d"/>
+    <rect x="410" y="119" width="12" height="5" rx="2" fill="#9aa5b1"/>
+    <rect x="426" y="120" width="12" height="4" rx="2" fill="#9aa5b1"/>
+  </g>
+  <line x1="357" y1="124" x2="443" y2="124" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Guidance score per token -->
+  <rect x="340" y="280" width="120" height="94" rx="12" fill="#fff8ee" stroke="#333" stroke-width="3"/>
+  <text x="400" y="304" text-anchor="middle" font-size="16" font-weight="700" fill="#222" letter-spacing="1">SCORE</text>
+  <g>
+    <rect x="362" y="338" width="12" height="17" rx="2" fill="#9aa5b1"/>
+    <rect x="378" y="314" width="12" height="24" rx="2" fill="#f09228"/>
+    <rect x="394" y="321" width="12" height="17" rx="2" fill="#f09228"/>
+    <rect x="410" y="336" width="12" height="2" rx="1" fill="#9aa5b1"/>
+    <rect x="426" y="338" width="12" height="5" rx="2" fill="#9aa5b1"/>
+  </g>
+  <line x1="357" y1="338" x2="443" y2="338" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Attempt -->
+  <path d="M648,225 H712 L732,245 V333 H648 Z" fill="#ffffff" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M712,225 V245 H732" fill="none" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke-width="6" stroke-linecap="round">
+    <line x1="661" y1="259" x2="696" y2="259" stroke="#8b5cc4"/>
+    <line x1="673" y1="277" x2="717" y2="277" stroke="#3b82c4"/>
+    <line x1="673" y1="295" x2="707" y2="295" stroke="#3a9d5d"/>
+    <line x1="661" y1="313" x2="687" y2="313" stroke="#8b5cc4"/>
+  </g>
+  <text x="690" y="363" text-anchor="middle" font-size="22" font-weight="700" fill="#222" letter-spacing="1">ATTEMPT</text>
+
+  <!-- Feedback -->
+  <path d="M341,455 H459 Q475,455 475,471 V503 Q475,519 459,519 H392 L374,533 L377,519 H341 Q325,519 325,503 V471 Q325,455 341,455 Z" fill="#fff4f2" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="356" cy="487" r="17" fill="#e0483e"/>
+  <path d="M349,480 L363,494 M363,480 L349,494" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <g stroke="#9aa5b1" stroke-width="6" stroke-linecap="round">
+    <line x1="386" y1="477" x2="456" y2="477"/>
+    <line x1="386" y1="497" x2="442" y2="497"/>
+  </g>
+  <text x="400" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#222" letter-spacing="1">FEEDBACK</text>
+</svg>

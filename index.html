@@ -69,6 +69,30 @@
           <tbody>
             <tr>
               <td style="padding:20px;width:30%;vertical-align:middle;text-align:center;">
+                <img src='images/bregman_tilting.svg' style="max-width:100%;" alt="Bregman Tilting Diagram">
+              </td>
+              <td style="padding:20px;width:70%;vertical-align:top">
+                <a href="data/bregman_tilting_arxiv.pdf" class="paper-link">
+                  <papertitle>Guiding LLMs at Inference Time via Bregman Tilting</papertitle>
+                </a>
+                <br>
+                <strong>JLB</strong>, Aryan Mokhtari, and Sanjay Shakkottai
+                <br>
+                <em>Preprint</em>
+                <br>
+                <a href="data/bregman_tilting_arxiv.pdf">PDF</a>
+                <p>We study inference-time guidance for LLMs in iterative problem solving, where the LLM generates an attempt, receives text feedback, and tries again.
+                  While putting prior attempts and feedback in context can be effective, it gives no control over how the LLM uses the feedback.
+                  We propose Bregman tilting, which complements input prompting by scoring each token by its change in log-probability when the feedback is added to the prompt,
+                  then updating the next-token distribution via mirror ascent under a Tsallis-entropy-based family of Bregman divergences indexed by <span class="math">&alpha;</span> &isin; [0,1].
+                  At <span class="math">&alpha;</span> = 1 this recovers exponential tilting, while <span class="math">&alpha;</span> &lt; 1 damps each token's tilt factor by its input-prompting likelihood. Theoretical analysis
+                  illuminates the role of <span class="math">&alpha;</span> in discounting the effects of erroneous scores on unlikely tokens, and experiments on coding and math reasoning show that
+                  Bregman tilting outperforms existing methods, with <span class="math">&alpha;</span> = 0 performing best.
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:20px;width:30%;vertical-align:middle;text-align:center;">
                 <img src='images/T3_unlearning.png' style="max-width:100%;" alt="Temper-Then-Tilt Unlearning Diagram">
               </td>
               <td style="padding:20px;width:70%;vertical-align:top">

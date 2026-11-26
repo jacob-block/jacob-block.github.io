@@ -152,3 +152,10 @@ ul {
   border-top: 1px solid #eee;
   margin-top: 40px;
 }
+
+.math {
+  font-family: 'Times New Roman', 'STIX Two Text', serif;
+  font-style: italic;
+  font-size: 1.2em;
+  line-height: 1;
+}
